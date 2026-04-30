@@ -1,32 +1,36 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sukoon E-Mitra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-# Test binary, built with `go test -c`
-*.test
+<header>
+    <h1>Sukoon E-Mitra</h1>
+    <p>हर सरकारी सेवा, एक ही जगह</p>
+</header>
 
-# Code coverage profiles and other test artifacts
-*.out
-coverage.*
-*.coverprofile
-profile.cov
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+</nav>
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+<section>
+    <h2>हमारी सेवाएं</h2>
+    <ul>
+        <li>Aadhaar Services</li>
+        <li>PAN Card</li>
+        <li>Online Forms</li>
+        <li>Government Schemes</li>
+    </ul>
+</section>
 
-# Go workspace file
-go.work
-go.work.sum
+<footer>
+    <p>Contact: 7733985630 | 9782036113 | 7877760189</p>
+</footer>
 
-# env file
-.env
-
-# Editor/IDE
-# .idea/
-# .vscode/
+</body>
+</html>
